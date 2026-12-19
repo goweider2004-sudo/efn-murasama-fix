@@ -27,7 +27,7 @@ public class EFNMurasamaAnimationsMixin {
         ),
         remap = false
     )
-    private static Object gnd$safeConfigGet(ModConfigSpec.ConfigValue instance, Operation<Object> original) {
+    private static Object gnd$safeConfigGet(ModConfigSpec.BooleanValue instance, Operation<Object> original) {
         try {
             return original.call(instance);
         } catch (Exception | LinkageError e) {
