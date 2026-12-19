@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="efn_murasama_config_fix"
+version="1.0.0"
+displayName="EFN Murasama Config Fix"
+description="Fixes IllegalStateException in EFNMurasamaAnimations on dedicated servers (NightFall 3.4.0)."
+authors="custom"
+
+[[dependencies.efn_murasama_config_fix]]
+    modId="neoforge"
+    type="required"
+    versionRange="[21.1.0,)"
+    ordering="NONE"
+    side="SERVER"
+
+[[dependencies.efn_murasama_config_fix]]
+    modId="efn"
+    type="required"
+    versionRange="[3.4.0,)"
+    ordering="NONE"
+    side="SERVER"

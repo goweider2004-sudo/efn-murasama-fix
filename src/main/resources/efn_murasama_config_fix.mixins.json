@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "package": "com.gnd.efnmurasamafix.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "minVersion": "0.8",
+  "mixins": ["EFNMurasamaAnimationsMixin"],
+  "injectors": { "defaultRequire": 0 }
+}
