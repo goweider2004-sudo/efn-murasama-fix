@@ -1,6 +1,5 @@
 package com.gnd.efnmurasamafix.mixin;
 
-import com.hm.efn.gameasset.animations.EFNMurasamaAnimations;
 import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
 import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
 import net.neoforged.neoforge.common.ModConfigSpec;
@@ -10,7 +9,7 @@ import org.spongepowered.asm.mixin.injection.At;
 import java.lang.reflect.Field;
 import java.util.function.Supplier;
 
-@Mixin(value = EFNMurasamaAnimations.class, remap = false)
+@Mixin(targets = "com.hm.efn.gameasset.animations.EFNMurasamaAnimations", remap = false)
 public abstract class EFNMurasamaAnimationsMixin {
 
     @WrapOperation(
